@@ -1,20 +1,20 @@
 {
-  "name": "pyspacemouse",
-  "package": "pyspacemouse",
-  "version": "1.0.0",
-  "title": "مكتبة pyspacemouse — مكتبة pyspacemouse للغة APL للغة APL",
-  "description": "مكتبة pyspacemouse للغة APL. كلمات عربية للغة APL تلف حزمة pyspacemouse.",
-  "entry": "pyspacemouse_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyspacemouse"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyspacemouse"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyspacemouse"
+ "name": "pyspacemouse",
+ "package": "pyspacemouse",
+ "version": "1.0.0",
+ "title": "مكتبة pyspacemouse للغة APL",
+ "description": "مكتبة pyspacemouse للغة APL. كلمات عربية للغة APL تلف حزمة pyspacemouse.",
+ "entry": "pyspacemouse_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyspacemouse"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyspacemouse"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyspacemouse"
 }
