@@ -3,7 +3,7 @@
  "package": "pyspacemouse",
  "version": "1.0.0",
  "title": "مكتبة pyspacemouse للغة APL",
- "description": "مكتبة pyspacemouse للغة APL. كلمات عربية للغة APL تلف حزمة pyspacemouse.",
+ "description": "قراءة فأرة الفضاء ثلاثية الأبعاد بأسماء عربية: المحاور والأزرار.",
  "entry": "pyspacemouse_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
