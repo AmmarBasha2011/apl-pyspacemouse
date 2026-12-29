@@ -1,3 +1,5 @@
+Last updated: 2026-12-07
+
 # مكتبة pyspacemouse للغة APL
 
 مكتبة pyspacemouse للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `pyspacemouse`.
